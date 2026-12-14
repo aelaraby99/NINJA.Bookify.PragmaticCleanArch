@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="NINJA.Bookify.Domain/NINJA.Bookify.Domain.csproj" />
+    <Project Path="NINJA.Bookify.Application/NINJA.Bookify.Application.csproj" Id="64f70fd7-0ca9-4e13-87ee-d765d2133fad" />
+  </Folder>
+</Solution>
