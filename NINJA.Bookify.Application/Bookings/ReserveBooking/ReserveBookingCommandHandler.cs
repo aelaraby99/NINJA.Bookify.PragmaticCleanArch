@@ -1,5 +1,6 @@
 ﻿using NINJA.Bookify.Application.Abstractions.Messaging;
 using NINJA.Bookify.Domain.Entities.Apartments;
+using NINJA.Bookify.Domain.Entities.Bookings;
 using NINJA.Bookify.Domain.Entities.Users;
 
 namespace NINJA.Bookify.Application.Bookings.ReserveBooking;
