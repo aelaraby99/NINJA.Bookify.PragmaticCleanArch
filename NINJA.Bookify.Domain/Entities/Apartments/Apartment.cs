@@ -1,7 +1,4 @@
-﻿using NINJA.Bookify.Domain.Abstractions;
-using NINJA.Bookify.Domain.Entities.Common;
-
-namespace NINJA.Bookify.Domain.Entities.Apartments;
+﻿namespace NINJA.Bookify.Domain.Entities.Apartments;
 
 public sealed class Apartment: Entity<Guid>
 {

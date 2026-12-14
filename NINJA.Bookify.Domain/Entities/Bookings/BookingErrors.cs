@@ -1,6 +1,4 @@
-﻿using NINJA.Bookify.Domain.Abstractions;
-
-namespace NINJA.Bookify.Domain.Entities.Bookings;
+﻿namespace NINJA.Bookify.Domain.Entities.Bookings;
 
 public static class BookingErrors
 {

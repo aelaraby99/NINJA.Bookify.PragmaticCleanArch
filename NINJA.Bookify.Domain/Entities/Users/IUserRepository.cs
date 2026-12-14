@@ -1,6 +1,4 @@
-﻿using NINJA.Bookify.Domain.Abstractions;
-
-namespace NINJA.Bookify.Domain.Entities.Users;
+﻿namespace NINJA.Bookify.Domain.Entities.Users;
 
 public interface IUserRepository : IUnitOfWork
 {

@@ -1,7 +1,5 @@
-﻿using NINJA.Bookify.Domain.Abstractions;
-using NINJA.Bookify.Domain.Entities.Apartments;
+﻿using NINJA.Bookify.Domain.Entities.Apartments;
 using NINJA.Bookify.Domain.Entities.Bookings.Events;
-using NINJA.Bookify.Domain.Entities.Common;
 
 namespace NINJA.Bookify.Domain.Entities.Bookings;
 

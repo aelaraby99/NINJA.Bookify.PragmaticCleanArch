@@ -1,5 +1,4 @@
 ﻿using NINJA.Bookify.Domain.Entities.Apartments;
-using NINJA.Bookify.Domain.Entities.Common;
 
 namespace NINJA.Bookify.Domain.Entities.Bookings;
 

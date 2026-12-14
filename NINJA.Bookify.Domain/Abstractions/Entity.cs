@@ -1,6 +1,4 @@
-﻿using NINJA.Bookify.Domain.Abstractions;
-
-namespace NINJA.Bookify.Domain.Abstractions;
+﻿namespace NINJA.Bookify.Domain.Abstractions;
 
 public abstract class Entity<T>
 {

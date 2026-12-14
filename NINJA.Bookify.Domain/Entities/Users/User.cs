@@ -1,5 +1,4 @@
-﻿using NINJA.Bookify.Domain.Abstractions;
-using NINJA.Bookify.Domain.Entities.Users.Events;
+﻿using NINJA.Bookify.Domain.Entities.Users.Events;
 namespace NINJA.Bookify.Domain.Entities.Users;
 
 public class User: Entity<Guid>
