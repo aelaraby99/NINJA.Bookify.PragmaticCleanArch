@@ -17,6 +17,9 @@ public class User: Entity<Guid>
         Email email
         ) : base(id)
     {
+        FirstName = firstName;
+        LastName = lastName;
+        Email = email;
     }
     public FirstName FirstName { get; private set; }
     public LastName LastName { get; private set; }
